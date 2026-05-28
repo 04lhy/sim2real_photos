@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+
+# CUT repo — server needs to clone it separately
+contrastive-unpaired-translation/
+
+# Checkpoints (generated during training)
+checkpoints/
+
+# Raw images too large for git (4.5G each)
+head_img_real/
+head_img_sim/
+
+# Generated on server — not committed
+output_plan_a/
